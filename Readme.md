@@ -1,0 +1,1 @@
+La funcionalidad de Git Remoto nos permite 
